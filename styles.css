@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+    background-color: #000000;
+    color:white
+
+
+}
+
+.test {
+    text-align: center;
+}
+.test2{
+    font-family: 'Roboto', sans-serif;
+    font-size: 18px;
+    text-align: center;
+
+}
+
+.pfp{
+    display: block;
+    margin: 0 auto;
+    width: 7%;
+    border-radius: 50%;
+    gap: 8px
+}
+
+.center-inline {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+.icon{
+    height: 40px;
+    border-radius: 50%;
+}
+
+.test3{
+    text-align: center;
+}
+
+
+
+.skills-list{
+    width:300px;
+    margin: 0 auto;
+    font-size: 18px;
+}
+
